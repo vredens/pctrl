@@ -8,8 +8,6 @@ This package aims to provide an easy way to enable process registry and control 
 
 For now, this uses Redis for registering and controlling distributed services. This is so we have some form of pausing or stopping running services or prevent new services from starting.
 
-It also provides a WebService which replies to health checks with success. This differs from a readiness check.
-
 This makes use of environment variables to configure the process.
 
 ### Redis Connector
